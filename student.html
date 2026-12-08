@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGO|SJDMNTS</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Load the saved theme first so the page does not flash white -->
+    <script>
+        var savedTheme = localStorage.getItem("ggoTheme");
+
+        if (savedTheme) {
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.setAttribute("data-theme", "dark");
+        }
+    </script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="brand">
+            <div class="headerlogo">
+                <a href="#description"><img src="student_db_pic/LOGO.png" alt="GGO Logo"></a>
+            </div>
+
+            <h3 id="GGO">Good<span> Genes </span>Organization</h3>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#mission">Mission &amp; Vision</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#join" class="nav-join">Join Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-buttons">
+            <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+            <button id="menuBtn" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <!-- WELCOME -->
+    <div class="welcome">
+        <section id="description">
+            <h1>Welcome to <span>Good Genes Organization</span></h1>
+            <p>The Good Genes Organization cultivate senior high
+                 school students to participate in different activities that will 
+                 encourage, motivate, and equip students in application of
+                  science and its interface with society. It upholds the 
+                  application of its abilities and learnings to be integrated
+                   into the institution, the environment, and the society.</p>
+        </section>
+
+        <img src="student_db_pic/BIGLOGO.png" class="logo" alt="GGO Logo">
+    </div>
+
+    <!-- MISSION AND VISION -->
+    <div class="objectives">
+        <section id="mission">
+            <h3>Mission</h3>
+            <p>The Good Genes Organization aims to inspire leadership and 
+                innovation in addressing the complex issues of our time, 
+                empowering members to explore, learn, and lead the way into a 
+                brighter genetically informed future.</p>
+        </section>
+
+        <section id="vision">
+            <h3>Vision</h3>
+            <p>The Good Genes Organization is driven by the tagline "Good Genes Create,
+                 Good Genes Lead the Way," envision itself as an instrument of San Jose 
+                 Del Monte National Trade Achool as an active gear in the machinery in 
+                 the scientific literacy, application of science to everyday life and
+                  excellence on a substantial scale.
+            </p>
+        </section>
+    </div>
+
+    <!-- SCIENTIST QUOTES -->
+    <div class="quotes">
+
+        <!-- First scientist: picture on the left -->
+        <div class="quote">
+            <img src="student_db_pic/marie.webp" alt="Marie Curie">
+
+            <div class="quote-text">
+                <blockquote>
+                    “I was taught that the way of progress was neither swift nor easy.”
+                </blockquote>
+                <p class="quote-author">Marie Curie <span>Physicist and Chemist</span></p>
+            </div>
+        </div>
+
+        <!-- Second scientist: picture on the right -->
+        <div class="quote reverse">
+            <img src="student_db_pic/albert.webp" alt="Albert Einstein">
+
+            <div class="quote-text">
+                <blockquote>
+                    “The important thing is not to stop questioning. Curiosity has its own reason for existing.”
+                </blockquote>
+                <p class="quote-author">Albert Einstein <span>Theoretical Physicist</span></p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- EVENTS -->
+    <h2 class="title" id="events">Events</h2>
+    <div class="events">
+        <section>
+        <a href="https://www.facebook.com/share/p/1KKdTCMRQ3/" class="event-link">
+            <h3>SCIENCE FAIR</h3>
+            <p>An interactive exhibition where students showcase their experiments,
+                 inventions, and research projects to solve real world problems through science.
+            </p>
+        </a>
+    </section>
+
+    <section>
+        <a href="https://www.facebook.com/share/p/1A2hDNWUEs/" class="event-link">
+            <h3>SCIENCE MONTH</h3>
+            <p>A month for celebration filled with engaging activities, competitions,
+                 and talks designed to spark curiosity and promote a deeper appreciation
+                  for science, technology, and innovation</p>
+        </a>
+    </section>
+
+    <section>
+        <a href="https://www.facebook.com/share/p/152siQ8MkGe/" 
+        class="event-link">
+            <h3>SCIENCE TIKTOK</h3>
+            <p>A short creative video competition where participants explain scientific concepts,
+                 trivia, or quick experiments in a fun, engaging, and easy-to-understand way.</p>
+        </a>
+    </section>
+    </div>
+
+    <!-- TRIVIA -->
+    <h2 class="title" id="trivia">Science Trivia</h2>
+    <div class="trivia-wrapper">
+
+        <button class="arrow" id="triviaPrev" aria-label="Previous">&#8249;</button>
+
+        <div class="trivia" id="triviaTrack">
+            <section>
+                <a href="earth_file/earth.html" class="trivia-link">
+                    <h3>Explore Your Home Planet</h3>
+                    <p>Understand Your Home Better.</p>
+                </a>
+            </section>
+
+            <section>
+                <a href="onion_file/onion.html" class="trivia-link">
+                    <h3>Chop, Cry, Discover!</h3>
+                    <p>Discover the Science Behind Onions!.</p>
+                </a>
+            </section>
+
+            <section>
+                <a href="water_file/water.html" class="trivia-link">
+                    <h3>Earth Water older than Earth?</h3>
+                    <p>How Is That Possible?</p>
+                </a>
+            </section>
+
+            <section>
+                <a href="blood_file/blood.html" class="trivia-link">
+                    <h3>Smallest Soldier Ever?</h3>
+                    <p>Learn More About Your White Blood Cell.</p>
+                </a>
+            </section>
+
+            <section>
+                <a href="airplane_file/airplane.html" class="trivia-link">
+                    <h3>Is it a Bird or an Airplane?</h3>
+                    <p>Meet the Magic Behind Planes.</p>
+                </a>
+            </section>
+        </div>
+
+        <button class="arrow" id="triviaNext" aria-label="Next">&#8250;</button>
+
+    </div>
+
+    <!-- MESSAGE BOX -->
+    <h2 class="title" id="contact">Send Us a Message</h2>
+    <div class="contact-box">
+        <form id="contactForm">
+
+            <label for="senderName">Name</label>
+            <input type="text" id="senderName" placeholder="Your name" required>
+
+            <label for="senderEmail">Email</label>
+            <input type="email" id="senderEmail" placeholder="Your email" required>
+
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" class="send-btn">Send Message</button>
+
+            <p id="formStatus"></p>
+
+        </form>
+    </div>
+
+    <!-- JOIN OUR TEAM -->
+    <div class="join" id="join">
+        <div class="join-text">
+            <h2>Join Our <span>Growing</span> Team</h2>
+            <p>Love science? Become part of Good Genes Organization
+                and help us inspire more students.</p>
+        </div>
+
+        <a href="https://www.facebook.com/profile.php?id=100087592860231" target="_blank" class="join-btn">Join Us</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>GOOD<span> GENES</span> ORGANIZATION</h2>
+        <h3>Contacts:</h3>
+        <ul>
+           <li><a href="mailto:your-email@gmail.com"> Email: your-email@gmail.com</a></li>
+            <li><a href="tel:+639000000000">Phone:  0900 000 0000</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=100087592860231" target="_blank">Facebook:  GGO Facebook Page</a></li>
+        </ul>
+        <p>&copy; 2026 Good Genes Organization | San Jose del Monte National Trade School</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

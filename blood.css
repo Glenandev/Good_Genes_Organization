@@ -1,0 +1,420 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101a19;
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    background: #101a19;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #f5d547;
+    font-size: 20px;
+}
+
+header h2 span {
+    color: white;
+    font-size: 20px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 550px;
+    background-image: linear-gradient(
+        rgba(16, 26, 25, 0.6),
+        rgba(16, 26, 25, 0.6)
+    ), url("blood_file_pic/hero.webp");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content p,
+.section-label {
+    color: #f5d547;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h3 {
+    color: #e3ebe8;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #f5d547;
+    color: #101a19;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.intro-image,
+.intro-text {
+    flex: 1;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.intro-text h2,
+.anatomy-text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.intro-text p,
+.anatomy-text p {
+    color: #c5d0cc;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* ANATOMY */
+
+.anatomy {
+    background: #172b27;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.anatomy-text,
+.anatomy-image {
+    flex: 1;
+}
+
+.anatomy-text ul {
+    padding-left: 20px;
+    color: #c5d0cc;
+    line-height: 2;
+}
+
+.anatomy-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.anatomy-image p {
+    color: #aab8b2;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* CELL TYPES */
+
+.cell-types {
+    padding: 90px 7%;
+    text-align: center;
+}
+
+.cell-types h2 {
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.cell-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cell-card {
+    background: #1b302b;
+    padding: 20px;
+    text-align: left;
+}
+
+.cell-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.cell-card h3 {
+    color: #f5d547;
+    margin-bottom: 12px;
+}
+
+.cell-card p {
+    color: #c5d0cc;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FACT SECTION */
+
+.fact-section {
+    background: #243d35;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.fact-section div,
+.fact-section img {
+    flex: 1;
+}
+
+.fact-section h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.fact-section p {
+    color: #d2ddd7;
+    line-height: 1.8;
+}
+
+.fact-section img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* QUIZ SECTION */
+
+.quiz-section {
+    background: #101a19;
+    padding: 90px 10%;
+}
+
+.quiz-section .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.quiz-section .category {
+    color: #f5d547;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.quiz-section .section-heading h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.quiz-section .section-heading > p:not(.category) {
+    color: #c5d0cc;
+    line-height: 1.7;
+}
+
+.quiz-container {
+    background: #172b27;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.quiz-top {
+    display: flex;
+    justify-content: space-between;
+    color: #f5d547;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.quiz-container h3 {
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.choice-btn {
+    padding: 15px;
+    background: #1b302b;
+    color: white;
+    border: 1px solid #3a554d;
+    text-align: left;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.choice-btn:hover {
+    border-color: #f5d547;
+    background: #243d35;
+}
+
+.choice-btn:disabled {
+    cursor: not-allowed;
+}
+
+.choice-btn.correct {
+    background: #1f4a33;
+    border-color: #4caf50;
+}
+
+.choice-btn.wrong {
+    background: #4a1f26;
+    border-color: #dc3545;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+#nextBtn {
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #f5d547;
+    border: none;
+    color: #101a19;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#nextBtn:hover {
+    background: #e0c13a;
+}
+
+#nextBtn:disabled {
+    background: #3a4a46;
+    color: #8fa099;
+    cursor: not-allowed;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b1412;
+    padding: 45px 7%;
+    text-align: center;
+}
+
+footer h2 {
+    color: #f5d547;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #c5d0cc;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.references {
+    margin: 25px 0;
+}
+
+.references a {
+    display: block;
+    color: #f5d547;
+    font-size: 12px;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.copyright {
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .introduction,
+    .anatomy,
+    .fact-section {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .cell-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-section {
+        padding: 60px 7%;
+    }
+
+    .quiz-section .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .quiz-container {
+        padding: 22px;
+    }
+
+}

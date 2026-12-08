@@ -1,0 +1,144 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GGO Teacher Dashboard</title>
+
+    <link rel="stylesheet" href="teacher_db.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+                <h2>GGO</h2>
+                <p>TEACHER PANEL</p>
+            </div>
+
+            <nav>
+                <a href="#dashboard" class="nav-link active">Dashboard</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#announcements" class="nav-link">Announcements</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+
+        </aside>
+
+        <main class="main-content">
+
+            <!-- DASHBOARD -->
+            <section id="dashboard" class="content-section">
+
+                <h1>Dashboard</h1>
+                <p>Welcome to the GGO Management Panel!</p>
+
+                <div class="summary-container">
+
+                    <div class="summary-card">
+                        <h3>Total Events</h3>
+                        <h2 id="eventCount">0</h2>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>Announcements</h3>
+                        <h2 id="announcementCount">0</h2>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>Gallery Photos</h3>
+                        <h2 id="galleryCount">0</h2>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- EVENTS -->
+            <section id="events" class="content-section">
+
+                <h1>Event Management</h1>
+                <p>Manage GGO events here.</p>
+
+                <form id="eventForm" class="management-form">
+
+                    <input type="text" id="eventName"
+                        placeholder="Event Name" required>
+
+                    <input type="date" id="eventDate" required>
+
+                    <textarea id="eventDescription"
+                        placeholder="Event Description" required></textarea>
+
+                    <button type="submit">Add Event</button>
+
+                </form>
+
+                <div id="eventList" class="item-list"></div>
+
+            </section>
+
+
+            <!-- ANNOUNCEMENTS -->
+            <section id="announcements" class="content-section">
+
+                <h1>Announcement Management</h1>
+                <p>Manage GGO announcements here.</p>
+
+                <form id="announcementForm" class="management-form">
+
+                    <input type="text" id="announcementTitle"
+                        placeholder="Announcement Title" required>
+
+                    <textarea id="announcementDescription"
+                        placeholder="Announcement Details" required></textarea>
+
+                    <button type="submit">Add Announcement</button>
+
+                </form>
+
+                <div id="announcementList" class="item-list"></div>
+
+            </section>
+
+
+            <!-- GALLERY -->
+            <section id="gallery" class="content-section">
+
+                <h1>Gallery Management</h1>
+                <p>Add and manage GGO photos here.</p>
+
+                <form id="galleryForm" class="management-form">
+
+                    <input type="text" id="galleryTitle"
+                        placeholder="Photo Title" required>
+
+                    <input type="url" id="galleryImage"
+                        placeholder="Image URL" required>
+
+                    <button type="submit">Add Photo</button>
+
+                </form>
+
+                <div id="galleryList" class="gallery-list"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="teacher_db.js"></script>
+
+</body>
+</html>

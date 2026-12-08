@@ -1,0 +1,298 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EAF5EC;
+    color: #333;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #075B35;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar-header h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.sidebar-header p {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 13px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #16834A;
+}
+
+#logoutBtn {
+    margin-top: auto;
+    padding: 12px;
+    background: #C0392B;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    background: #A93226;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.content-section {
+    display: block;
+    min-height: 350px;
+    padding: 30px;
+    margin-bottom: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    scroll-margin-top: 20px;
+}
+
+.content-section h1 {
+    color: #075B35;
+    margin-bottom: 12px;
+}
+
+.content-section > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* SUMMARY CARDS */
+
+.summary-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.summary-card {
+    flex: 1;
+    min-width: 170px;
+    padding: 25px;
+    background: #EAF5EC;
+    border-left: 5px solid #16834A;
+    border-radius: 8px;
+}
+
+.summary-card h3 {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.summary-card h2 {
+    font-size: 30px;
+    color: #075B35;
+}
+
+/* FORMS */
+
+.management-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.management-form input,
+.management-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.management-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.management-form input:focus,
+.management-form textarea:focus {
+    border-color: #16834A;
+}
+
+/* BUTTONS */
+
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.management-form button {
+    padding: 13px;
+    background: #075B35;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.management-form button:hover {
+    background: #16834A;
+}
+
+/* ITEM LIST */
+
+.item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item-card {
+    padding: 20px;
+    background: #F7FAF7;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.item-card h3 {
+    color: #075B35;
+    margin-bottom: 10px;
+}
+
+.item-card p {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.delete-btn {
+    padding: 9px 15px;
+    margin-top: 10px;
+    background: #C0392B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.delete-btn:hover {
+    background: #A93226;
+}
+
+/* GALLERY */
+
+.gallery-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.gallery-card {
+    overflow: hidden;
+    background: #F7FAF7;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.gallery-card img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.gallery-card h3 {
+    padding: 12px;
+    color: #075B35;
+}
+
+.gallery-card .delete-btn {
+    margin: 0 12px 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .sidebar-header {
+        margin-bottom: 20px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar nav a {
+        flex: 1;
+        text-align: center;
+        min-width: 120px;
+    }
+
+    #logoutBtn {
+        margin-top: 20px;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .content-section {
+        padding: 20px;
+    }
+}
